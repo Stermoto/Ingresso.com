@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineSolek</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <p>CineSolek</p>
+        </div>
+        <div class="conteudo">
+            <p>EM CARTAZ></p>
+            <div class="filme" id="filme1">
+                <img src="images/mario.png" alt="">
+                <div class="descricao">
+                    <h3>Mario Galaxy</h3>
+                    <p>Valor: R$ 22,00</p>
+                </div>
+                <div class="botao">
+                    <button class="menos"><p>-</p></button>
+                    <span class="qntd"><p>0</p></span>
+                    <button class="mais"><p>+</p></button>
+                </div>
+            </div>
+            <div class="filme" id="filme2">
+                <img src="images/devoradores.png" alt="">
+                <div class="descricao">
+                    <h3>Devoradores de Estrelas</h3>
+                    <p>Valor: R$ 25,00</p>
+                </div>
+                <div class="botao">
+                    <button class="menos"><p>-</p></button>
+                    <span class="qntd"><p>0</p></span>
+                    <button class="mais"><p>+</p></button>
+                </div>
+            </div>
+            <div class="filme" id="filme3">
+                <img src="images/jujutsu.png" alt="">
+                <div class="descricao">
+                    <h3>Jujutsu Kaisen:Execução</h3>
+                    <p>Valor: R$ 18,00</p>
+                </div>
+                <div class="botao">
+                    <button class="menos"><p>-</p></button>
+                    <span class="qntd"><p>0</p></span>
+                    <button class="mais"><p>+</p></button>
+                </div>
+            </div>
+        </div>
+
+        <div class="checkout">
+            <h3 id="h3final">Total da Compra: <span id="total">R$ 0,00</span></h3>
+            <button id="final"><p>Finalizar compra</p></button>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
